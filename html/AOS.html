@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation os scroll</title>
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+      <style>
+        section{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            justify-items: center;
+            margin-block: 1000px;
+        }
+        div{
+            height: 300px;
+            width: 400px;
+            display: grid;
+            place-content: center;
+        }
+        div:nth-child(1){
+            background-color: gray;
+            font-size: 64px;
+        }
+        div:nth-child(2){
+            
+            background-color: red;
+            font-size: 64px;
+        }
+        
+      </style>
+</head>
+<body>
+    <!-- container -->
+     <section>
+        <div data-aos="fade-up" data-aos-duration="2000" data-aos-mirror="true">💩</div>
+        <div data-aos="flip-up" data-aos-duration="2000"data-aos-mirror="true"
+         >🐈</div>
+        <div>🏇</div>
+        <div>👶</div>
+     </section>
+    
+    <!-- AOS script -->
+       <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+  
+</html>
